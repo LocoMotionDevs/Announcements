@@ -1,0 +1,35 @@
+**Super City Update 32**
+**Version 314**
+
+*Changelog*
+```
+- Added Indestructible 2nd Edition Pack
+    - Added Invinci-Pitbull 2nd Edition
+    - Added Omniham 2nd Edition
+- Added Powers
+    - Added Super Smash Power (Exclusive to Indestructible 2nd Edition Pack until it enters Power Shop 7/1/2026)
+    - Web Shot moves to Power Shop
+- Added Pets
+    - Alpaca
+    - Mallard
+    - Alligator
+    - Donkey
+    - Flying Fox
+    - Bear
+    - Tiger
+    - Ox
+    - Bandicoot
+    - Snow Leopard
+- Added Death Effects
+- Added In-Game notification whenever a Player defeats another Player
+- Improved Power Shop
+    - Power preview pop up
+    - Includes videos for every Power
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Fixed a bug where the Daily Shop reset on Wednesdays would glitch
+- Fixed a bug where Grapple Cape would Multishot
+- Fixed a bug where Shogo in the Pack Preview had Red Hair
+    - Added Shogo’s Red Hair as an Extra Cosmetic in the Pack
+- Wonder Web Pack is no longer available for purchase after Shop Reset
+```

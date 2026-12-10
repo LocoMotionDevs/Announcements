@@ -1,0 +1,23 @@
+**Super City Update 40**
+**Version 406**
+
+*Changelog*
+```
+- Added Lumen Troop Pack (Available until 10/14/26)
+    - Lumen Blue (Mouse)
+    - Lumen Green (Fox)
+    - Lumen Purple (Elephant)
+    - Lumen Red (Bear)
+- Added Power
+    - Energy Projection (Exclusive to Lumen Troop Pack until it enters Power Shop 10/14/26)
+        - Energy Sword
+        - Energy Bow and Sword Arrow
+        - Force Bubble
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Fixed a bug causing unusually long Titanimal cooldowns
+- Fixed a bug causing Legendary Titanimal description texts to be tiny
+- Fixed a bug causing Target Dummies to not return to original position
+- Fixed a bug causing Titanimals to get thrown when grabbing Target Dummies
+- Rivet Pack is no longer available for purchase after Shop Reset
+```

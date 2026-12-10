@@ -1,0 +1,32 @@
+**Super City Update 27**
+**Version 273**
+
+*Changelog*
+```
+- Added Building Destruction
+- Added Iron Heroes Pack
+    - Added Iron Moo
+    - Added War Moochine
+- Added Powers
+    - Added Missiles Power (Exclusive to Iron Heroes Pack until it enters Power Shop 5/27/2026)
+    - Speed moves to Power Shop
+- Added Pets
+    - Buffalo
+    - Sparrow
+    - Fennec Fox
+    - Iguana
+    - Orangutan
+    - Cat
+    - Clownfish
+    - Hen
+    - Armadillo
+    - Bighorn
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Fixed bugs allowing players to claim One Time Gold and Diamond more than once
+    - Players who abused this glitch had their gold and inventories reset to before the glitch occurred
+    - Please don’t abuse infinite money glitches. It creates big headaches for us.
+- Fixed a bug that allowed you to time travel to see content not yet available
+- Fixed a bug where two packs were set to release at the same time by accident
+- Hyperspeed Pack is no longer available for purchase after Shop Reset
+```

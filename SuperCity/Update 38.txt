@@ -1,0 +1,35 @@
+**Super City Update 38**
+**Version 389**
+
+*Changelog*
+```
+- Added Titanimal Dex
+- Added Titanimals
+    - 8 Varieties of Rivet
+        - Legendary
+            - Rivet - Royal Guard (Gray and Gold)
+            - Rivet - Tactical (Green)
+            - Rivet - Explorer (Orange and Red)
+        - Rare
+            - Rivet - Grand (Yellow)
+            - Rivet - Plasma (Purple)
+            - Rivet - Smoulder (Brown)
+            - Rivet – Admiral (Red)
+        - Common
+            - Rivet - (Gray)
+- Added Rivet Pack (Available until 9/16/26)
+    - Legendary Rivet – Royal Guard (Gray and Gold)
+    - Legendary Rivet – Tactical (Green)
+- Added Powers
+    - Flame Dash (Exclusive to Rivet Titanimal – Any Rarity)
+    - Sword & Shield (Exclusive to Rivet Titanimal – Any Rarity)
+- Added Titanimal Equipping and Selling to Fusion Shop
+- Adjust how Economy Data is stored
+    - Please let us know if you notice any issues with your player data
+- Optimize memory usage
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Fixed a bug with the Phantomb Icon
+- Remove extra Bird and Cricket ambience
+- Lizzord Pack is no longer available for purchase after Shop Reset
+```

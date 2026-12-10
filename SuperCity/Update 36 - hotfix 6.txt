@@ -1,0 +1,19 @@
+**Super City Update 36 - Hotfix 6**
+**Version 377**
+
+*Changelog*
+```
+- Added Pets
+    - Salmon
+    - Red Panda
+    - Lamb
+    - Rabbit
+    - Zebra
+    - Beaver
+- Disconnect Players that don't match current version
+- Now returns to Main Menu if you disconnect from Cloud code
+- Try to fix an error with Boulders
+- Try to fix an error with the Building Manager
+- Hopefully fix Nova/Bananarang crash for real this time
+    - So it turns out there were two separate crashing bugs at the same time ;-;
+```

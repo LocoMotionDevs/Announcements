@@ -1,0 +1,21 @@
+**Super City Update 25**
+**Version 256**
+
+*Changelog*
+```
+- Add Hyperspeed Pack
+- Add Speed power
+- Reset the Diamond's location (you can now claim it again)
+- Make small objects eventually respawn after being destroyed
+- Added more analytics
+- Add a new billboard, removed a couple of billboards
+- Add an option to disable turning entirely
+- Add an error message warning you if you disconnected from the servers
+- Increase the time you can take the headset off before the game times out
+- (Hopefully) Fix a bug where the headset would display a black bar on the right side of the screen
+- (Hopefully) Fix a bug causing the upgrades to randomly unequip
+- Fix a bug that allowed Upgrade purchases when a power is Locked
+- Fix a bug that caused some players to encounter an error that made it appear as if they were in the wrong version of the game
+- Fix some bugs that happened around the daily resets
+- Fix a shader issue affecting the character smoothness
+```

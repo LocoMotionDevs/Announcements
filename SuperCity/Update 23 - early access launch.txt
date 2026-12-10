@@ -1,0 +1,45 @@
+**Super City Update 23 - Early Access Launch**
+**Version 241**
+
+*Changelog*
+```
+- Released Super City in Early Access
+- Added 12 Powers
+    - 7 Attack Powers
+        - Boulder
+        - Fire
+        - Hot Dog Beam
+        - Laser
+        - Necromancy
+        - Ranger
+        - Telekinesis
+    - 5 Movement Powers
+        - Giant
+        - Thrusters
+        - Web
+        - Wings
+        - Blast
+- And more Powers coming every week!
+- Added 169 Cosmetics
+    - 100 Hats
+    - 47 Skins
+    - 22 Backs
+- And more Cosmetics coming every week!
+- Added 50 Pets
+- And more Pets coming every week!
+- Added PvP
+- Added Co-Op
+- Added an Open World
+- Added a Hub Area
+- Added Wanted levels
+- Added Enemies
+- Added Pedestrians
+- Added 4 Bosses
+    - Simurgh
+    - Behemoth
+    - Tiamat
+    - Azazel
+- Added Ranger Premium Pack
+- Added Joystick Controls
+- Added Gorilla Controls
+```

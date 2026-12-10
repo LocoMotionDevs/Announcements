@@ -1,0 +1,32 @@
+**Super City Update 28**
+**Version 280**
+
+*Changelog*
+```
+- Improve Player Distribution in Quickplay
+    - Players should now see more other Players on average in their Lobbies
+- Added Defender Pack
+    - Added Dark Racoon
+    - Added The Giggler
+- Added Powers
+    - Added Grapple Cape Power (Exclusive to Defender Pack until it enters Power Shop 6/3/2026)
+    - Blink moves to Power Shop
+- Added Pets
+    - Manatee
+    - Bass
+    - Polar Bear
+    - Marten
+    - Gaur
+    - Sea Horse
+    - Frog
+    - Pelican
+    - Python
+    - Bat
+- Added Content Creator (Newscaster) Helmet Cosmetics
+    - Keep your eyes peeled for these in game! Only Newscasters get these cosmetics!
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Fixed a bug that caused glitches with the User Interface List in the Pause Menu if you had joined a Lobby by Room Code
+- Fixed a bug that caused Metallic textures to look very dark at Night
+- Ninja Pack is no longer available for purchase after Shop Reset
+```

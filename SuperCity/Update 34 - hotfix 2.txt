@@ -1,0 +1,7 @@
+**Super City Update 34 - Hotfix 2**
+**Version 336**
+
+*Changelog*
+```
+- Fixed a bug that was causing the Super Smash power to not be available in the list to purchase for Gold
+```

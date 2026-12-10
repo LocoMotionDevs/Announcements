@@ -1,0 +1,7 @@
+**Super City Update 28 - Hotfix 3**
+**Version 285**
+
+*Changelog*
+```
+- (Hopefully) Fix a bug where the game would sometimes crash when you join a lobby
+```

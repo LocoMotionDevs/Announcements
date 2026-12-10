@@ -1,0 +1,7 @@
+**Super City Update 28 - Hotfix 2**
+**Version 283**
+
+*Changelog*
+```
+- Temporarily limit lobbies to max 10 players to help performance
+```

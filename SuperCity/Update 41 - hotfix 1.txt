@@ -1,0 +1,13 @@
+**Super City Update 41 - Hotfix 1**
+**Version 417**
+
+*Changelog*
+```
+- Fix some issues with skelizzord teeth clipping through the mouth
+- (Hopefully) Fixed a bug where some Titanimals were doing way too much damage and 3-shotting bosses
+- Fixed a bug where the Skelizzord charge FX was not changing color with the variant
+- Fixed a spelling mistake in the Skelizzord Pack description
+- Do a heavy optimization pass on the game
+- Fixed a bug where the taurus axe was the wrong color
+- Fixed a bug where character upgrades were affecting Titanimal form
+```

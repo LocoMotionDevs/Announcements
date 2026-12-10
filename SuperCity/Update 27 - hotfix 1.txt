@@ -1,0 +1,7 @@
+**Super City Update 27 - Hotfix 1**
+**Version 274**
+
+*Changelog*
+```
+- Greatly improve performance
+```

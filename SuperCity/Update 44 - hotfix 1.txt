@@ -1,0 +1,7 @@
+**Super City Update 44 - Hotfix 1**
+**Version 483**
+
+*Changelog*
+```
+- Fixed a bug that caused desyncing issues, resulting players effectively being in multiple lobbies at the same time.
+```

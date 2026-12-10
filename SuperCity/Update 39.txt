@@ -1,0 +1,32 @@
+**Super City Update 39**
+**Version 397**
+
+*Changelog*
+```
+- Added Mech Boss
+- Added Titanimal
+    - 8 Varieties of Taurus
+        - Legendary
+            - Taurus – Moo (Cow)
+            - Taurus – Inferno (Red)
+            - Taurus – Solar Frost (Yellow and Blue)
+        - Rare
+            - Taurus – Abominable (Blue)
+            - Taurus – Lux (Green and Gold)
+            - Taurus – Spooky (Orange)
+        - Common
+            - Taurus – Steampunk (Yellow)
+            - Taurus – Nocturne (Purple)
+- Added Taurus Pack (Available until 9/30/26)
+    - Legendary Taurus – Moo (Cow)
+    - Legendary Taurus – Inferno (Red)
+- Added Powers
+    - Lightning Axe (Exclusive to Taurus Titanimal – Any Rarity)
+        - Lightning Axe Throw
+            - If it lands on a surface, it will pull you to the surface
+        - Lightning Axe is also a Melee weapon
+- Added Target Dummies
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Phantomb Pack is no longer available for purchase after Shop Reset
+```

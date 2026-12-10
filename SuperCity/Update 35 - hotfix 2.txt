@@ -1,0 +1,19 @@
+**Super City Update 35 - Hotfix 2**
+**Version 347**
+
+*Changelog*
+```
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Added Pets
+    - Lynx
+    - Lemur
+    - Octopus
+    - Gecko
+    - Kingfisher
+    - Bull
+    - Gemsbok
+    - Wolf
+    - Wildebeest
+    - Cougar
+```

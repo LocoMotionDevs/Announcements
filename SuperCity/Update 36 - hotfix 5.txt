@@ -1,0 +1,13 @@
+**Super City Update 36 - Hotfix 5**
+**Version 375**
+
+*Changelog*
+```
+- Optimize all the car models
+- Fixed an error causing logs saying "Player not found"
+- Fixed various errors causing logs about cloud save and economy data
+- Fixed an error causing logs with building destruction
+- Fixed a bug causing Vivox error spam when there are Vivox outages, which was causing crashes
+    - This *should* include crashes related to Nova, Gigantape, and other abilities. Because of the error spam from Vivox, using these other abilities would push the game over the edge and cause the crash.
+    - Please let us know if you're still experiencing crashes after updating.
+```

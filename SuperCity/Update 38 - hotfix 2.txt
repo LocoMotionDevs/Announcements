@@ -1,0 +1,19 @@
+**Super City Update 38 - Hotfix 2**
+**Version 393**
+
+*Changelog*
+```
+- Rerouted Voice Chat so you can now hear others in recordings
+    - Please let us know if you experience any weird Voice Chat issues
+- Fixed a bug where the Rivet Pack description showed "???" for the names instead of the proper names
+- Fixed a bug where terminals were getting activated while using Titanimals
+- Fixed a bug where Mission progress could be gained while using Titanimals
+- Fixed a bug where Spawned Minions would stay after switching to a Titanimal
+- Fixed a bug where numbers and underscores were not appearing in Player Base names
+- Show Titanimal level when using one
+- Fixed a bug where Rivet dash colors were showing the wrong color
+- Immediately equip Titanimal created through Fusion
+- Fixed a bug with some of the Titanimal names in the UI
+- Fixed a bug with a broken Sword upgrade
+    - Yeah, Sword got accidentally released AGAIN in a previous patch. We’re just leaving it. Enjoy!
+```

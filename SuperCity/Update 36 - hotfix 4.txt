@@ -1,0 +1,9 @@
+**Super City Update 36 - Hotfix 4**
+**Version 372**
+
+*Changelog*
+```
+- Fixed a bug where you could spawn infinite Necromancers
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+```

@@ -1,0 +1,36 @@
+**Super City Update 26**
+**Version 265**
+
+*Changelog*
+```
+- Added Ninja Pack
+- Added Powers
+    - Blink (Exclusive to Ninja Pack until it enters Power Shop 5/20/2026)
+    - Super Fist moves to Power Shop
+- Reset Diamond Location (claim it again!)
+- Improved Sound Effects
+    - Hotdog Beam
+        - Shoot
+    - Necromancy
+        - Fire
+        - Scythe Summon
+        - Scythe Hit
+    - Speed
+        - Boost Start
+    - Super Fist
+        - Boost Start
+    - Ranger
+        - Bolt
+        - Sword Summon
+        - Sword Hit
+    - Telekinesis
+    - Fire
+        - Explosion
+- Optimize Performance
+- Update Netcode Version
+- (Hopefully) Fixed a bug allowing purchase of certain powers when they are supposed to be unavailable
+- Fixed a bug with Telekinesis FX on remote players
+- Fixed a bug where Joystick Locomotion getting stuck in the ground
+- Fixed a bug where High-Speed Punches were not always connecting
+- Indestructible Pack is no longer available for purchase
+```

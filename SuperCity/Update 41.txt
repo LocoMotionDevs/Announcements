@@ -1,0 +1,32 @@
+**Super City Update 41**
+**Version 414**
+
+*Changelog*
+```
+- Added Titanimal
+    - 9 Varieties of Skelizzord (Fusions and Common available in Egg Roll starting 10/28/26)
+        - Legendary
+            - Skelizzord – Divine (White)
+            - Skelizzord – Wrath (Red)
+        - Rare
+            - Skelizzord – Digiterror (Yellow)
+            - Skelizzord – Nightshade (Purple)
+            - Skelizzord – Alpha (Green)
+            - Skelizzord – Skyburn (Orange)
+        - Common
+            - Skelizzord – Ancient (Brown)
+            - Skelizzord – Bonemeal (Cream)
+            - Skelizzord – Ashen (Gray)
+- Added Skelizzord Pack (Available now until 10/28/26)
+    - Legendary Skelizzord – Divine (White)
+    - Legendary Skelizzord – Wrath (Red)
+- Added Powers
+    - Dark Breath (Exclusive to Skelizzord Titanimal – Any Rarity)
+        - Charge to shoot Dark Projectiles
+- Added roll possibility sign to the Egg Roll
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Fixed a bug where the Taurus axe colors were incorrect
+- Fixed a bug where the Taurus Pack Pose had the axe floating
+- Taurus Pack is no longer available for purchase after Shop Reset
+```

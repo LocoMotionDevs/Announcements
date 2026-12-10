@@ -1,0 +1,39 @@
+**Super City Update 35**
+**Version 343**
+
+*Changelog*
+```
+- Added Player Bases
+- Added Player Level System
+- Added Sus Pack
+    - Added Sus Red
+    - Added Sus Yellow
+    - Added Sus Green
+- Added Powers
+    - Added Prop Knife (Exclusive to Sus Pack until it enters Power Shop 7/22/2026)
+    - Freeze moves to Power Shop
+- Added Pets
+    - Snake
+    - Shoebill
+    - Horned Lizard
+    - Jackal
+    - Colobus
+    - Monitor Lizard
+    - Crow
+    - Goat
+    - Otter
+    - Orca
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Change the day of the year to be random when starting a new lobby
+    - This changes when sunset and sunrise times are for that lobby
+- Added ability to mute specific players in lobby by clicking on their name in the pause menu
+- Added new SFX to skeleton and chain summon for the Skeleton Chain power
+- Added a notification when you are the one sharing powers with the lobby
+- Added a notification when a player changes the weather
+- Fixed a bug where Euclid intro was playing multiple times
+- (Hopefully) Fixed a bug that allowed you to purchase Powers in the Shop that shouldn’t be available yet
+- Extended timer for Iron Zeroes pack by 1 week
+    - We’re preparing for a *giant* (wink wink) update, but need a little more time, so there won’t be a new pack next week 7/15/26, instead it’ll be 7/22/26.
+- Just Ice Pack is no longer available for purchase after Shop Reset
+```

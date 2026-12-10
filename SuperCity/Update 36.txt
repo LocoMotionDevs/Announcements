@@ -1,0 +1,57 @@
+**Super City Update 36**
+**Version 362**
+
+*Changelog*
+```
+- Added Titanimal System
+    - 6 Varieties of Lizzord
+        - Legendary
+            - Lizzord - Magma (black)
+            - Lizzord - Frost (blue)
+        - Rare
+            - Lizzord - Venomous (purple)
+            - Lizzord - Flame (red)
+        - Common
+            - Lizzord - (green)
+            - Lizzord - Shimmer (yellow)
+    - 6 Varieties of Gigantape
+        - Legendary
+            - Gigantape – Holographape (blue)
+            - Gigantape – Ion (white)
+        - Rare
+            - Gigantape – Ghoulape (bright green)
+            - Gigantape – Grape (purple)
+            - Gigantape - Jade (pale green)
+        - Common
+            - Gigantape - (brown)
+- Added Fusion machine to combine Titanimals into higher-rarity ones
+- Added Egg Roll machine to roll for Titanimal eggs
+- Added Lizzord Pack (Available until 8/19/26)
+    - Legendary Lizzord – Magma (black)
+    - Legendary Lizzord – Frost (blue)
+- Added Gigantape Pack (Available until 8/5/26)
+    - Legendary Gigantape - Holographape (blue)
+    - Legendary Gigantape – Ion (white)
+- Added Powers
+    - Fire Breath (Exclusive to Lizzord Titanimal)
+    - Bananarang (Exclusive to Gigantape Titanimal)
+    - Skeleton Chain moves to Power Shop
+    - Prop Knife moves to Power Shop
+- Added Pets
+    - Penguin
+    - Catfish
+    - Antelope
+    - Crocodile
+    - Hamster
+    - Dingo
+    - Kitsune
+    - Duck
+    - Platypus
+    - Chipmunk
+- Improved SFX and VFX of Cosmetic Machines on Hub Platform
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Fixed a bug where Player Level text in your nametag doesn't appear correctly
+- Iron Zeroes Pack is no longer available for purchase after Shop Reset
+- Sus Pack is no longer available for purchase after Shop Reset
+```

@@ -1,0 +1,13 @@
+**Super City Update 39 - Hotfix 1**
+**Version 401**
+
+*Changelog*
+```
+- Added text labels below items you equip in the wardrobe
+- Kick players who are AFK for a long time
+- Fixed a bug causing the Mech Boss spawner to be destroyed upon summoning the boss
+- Fixed a bug where the wheel in the Main Menu UI was not spinning
+- Fixed a bug causing the hands to be jittering in the model for the Titanimal you rolled
+- (Hopefully) Fixed a bug where voice chat was generally being choppy
+- Fixed a bug with the Taurus arms where they'd clip into the Players view
+```

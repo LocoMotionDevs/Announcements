@@ -1,0 +1,68 @@
+**Super City Update 44**
+**Version 482**
+
+*Changelog*
+```
+- Added Titanimal
+    - 6 Varieties of Grizzle (Only Common variants available in Egg Roll, starting 12/23/26 at 5 PM PST)
+        - Legendary: Lethal, Mauler
+        - Rare: Polar, Stryker, Victor
+        - Common: Orso
+    - Honey Hive Power
+        - Right hand swings a honey dipper. Dripping honey deals splash damage where it lands
+        - Left hand sprays a stream of bees that deals 50 damage per second
+- Added Grizzle Pack (Available 11/18/26 at 5 PM PST until 12/23/26 at 5 PM PST)
+    - Legendary
+        - Grizzle - Lethal
+        - Grizzle - Mauler
+- Added Starter Pack 2 (Robo Bear, Robo Cat and Robo Dog)
+- Removed Starter Pack 1
+- Added the Super City Express
+    - An elevated train now loops around the city and stops at two Stations
+    - Hop on and ride it!
+- Added Blimps
+    - Blimps fly over the city on set routes
+    - Destroy one for a $1,000 Cash drop, but it raises your Wanted Level
+    - Destroyed Blimps catch fire, nosedive and explode on impact, damaging anything nearby
+- Weather & Sky Changes
+    - Upgraded the weather, time of day and lighting, so the sky looks different
+    - Redrew the clouds
+    - Fog is about as hazy as before at street level, but much clearer high above the City
+    - Updated the Rain, Snow and Dust effects
+    - Removed the Day Bugs and Dust Motes ambiences
+    - The HUD clock follows the new day cycle, so the sun rises and sets later
+- The Change Weather terminal now announces the new weather and always picks a different one
+- Power Sharing now costs $10,000 (was $2,500) and has a 1-hour cooldown
+- Golden Ape costs $1,000,000 Cash instead of Gold
+- Daily missions for destroying enemies need fewer kills
+- Fewer enemies spawn at once when lots of players are wanted nearby
+- Clear weather is more common
+- Action music now plays while you're fighting a boss
+- You get a notification when another player hurts you
+- Purchase terminals update immediately when an item becomes locked or unlocked
+- Up to three HUD pop-ups can show at a time
+- Melee hit and summon effects now scale with Titanimal and weapon size
+- New Turf War Capture Point effects that glow White (Neutral), Blue (Heroes) or Red (Villains)
+- Hub World Changes
+    - Removed the Boss "Wanted" Billboards
+    - Moved the Target Dummies further out
+    - Updated the floating base model
+- Removed Halloween Decorations and Halloween NPCs
+- Updated one of the Billboards (PAYDAY: Aces High)
+- Major performance improvements, especially on Quest
+- The game can no longer hang forever on "Initializing services..." or "Loading game...". You'll get an error or be sent back to the Main Menu instead
+- Fixed a crash when earning Cash from Capture Points
+- Fixed a bug where cars and pedestrians sped along their paths after joining a lobby
+- Fixed a bug where webbing onto a moving object spun and flung you
+- Fixed a bug where webs, grapples and grabs stayed in midair on collapsing buildings and moving Boss parts
+- Fixed a bug where Titanimal fireballs fired into the ground disappeared
+- Fixed a bug where Blink stayed on cooldown with no charges after switching servers
+- Fixed a bug where turning off dynamic resolution turned it back on
+- Fixed a bug where your mouth would move while muted
+- Fixed a bug where enemies would spawn inside the Hub area
+- Fixed a bug where limos counted as small cars for missions
+- Fixed a bug where you could see through some fingers on the Skele arms
+- Fixed a bug where the Ghoulape variant had the wrong colors
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+```

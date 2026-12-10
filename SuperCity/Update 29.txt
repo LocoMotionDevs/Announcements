@@ -1,0 +1,37 @@
+**Super City Update 29**
+**Version 292**
+
+*Changelog*
+```
+- Added Heist System
+    - This is still a work in progress, please leave us feedback on how it could improve!
+- Added Space Force Pack
+    - Added Dark Invader
+    - Added Grooba
+- Added Powers
+    - Added Space Force Power (Exclusive to Space Force Pack until it enters Power Shop 6/10/2026)
+    - Missiles moves to Power Shop
+- Added Pets
+    - Moose
+    - Toucan
+    - Cheetah
+    - Fox
+    - Quail
+    - Arowana
+    - River Dolphin
+    - Eagle
+    - Parrot
+    - Sea Otter
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Improved visuals of Chicken Statue for Discord Invite Link
+- Improve performance
+- Fix a bug where Telekinesis could one-shot Buildings
+- Fix objects sometimes glitching out when far away
+- Fix a bug where Fragments from destroyed objects would jitter
+- Fix a bug where Pets in the Wardrobe UI would animate incorrectly
+- Fix a bug where Web Lines stayed after you switched off the Power
+- Fix a bug where Debris beneath destroyed Buildings wouldn't appear
+- Fix holes around the outside of the city
+- Iron Heroes Pack is no longer available for purchase after Shop Reset
+```

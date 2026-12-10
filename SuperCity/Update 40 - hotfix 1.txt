@@ -1,0 +1,7 @@
+**Super City Update 40 - Hotfix 1**
+**Version 408**
+
+*Changelog*
+```
+- Fixed a bug causing the Energy Projection Power to be available for everyone
+```

@@ -1,0 +1,32 @@
+**Super City Update 31**
+**Version 306**
+
+*Changelog*
+```
+- Added Dark Nova Pack
+    - Added Shogo
+    - Added Cursemark
+- Added Powers
+    - Added Nova Power (Exclusive to Dark Nova Pack until it enters Power Shop 6/24/2026)
+    - Space Force moves to Power Shop
+- Added Pets
+    - Numbat
+    - Hornbill
+    - Sloth
+    - Ferret
+    - Jellyfish
+    - Kirin
+    - Dove
+    - Wombat
+    - Pudu
+    - Sheep
+- Added Controller Vibration (Haptics) to Powers
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Adjusted Melee weapons to now slice through multiple objects instead of just the first object hit
+- Adjusted Bullet whizz sound effects to be more subtle
+- Fixed a bug where Car Sound Effects were not playing every time
+- Fixed nighttime lighting made certain metallic textures very dark
+- Fixed a bug where Pets would clip through the ground
+- Space Force Pack is no longer available for purchase after Shop Reset
+```

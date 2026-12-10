@@ -1,0 +1,7 @@
+**Super City Update 38 - Hotfix 1**
+**Version 390**
+
+*Changelog*
+```
+- Fixed a bug where you couldn't punch buildings
+```
