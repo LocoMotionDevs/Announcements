@@ -1,0 +1,7 @@
+**Super City Update 36 - Hotfix 1**
+**Version 364**
+
+*Changelog*
+```
+- Fixed a bug causing Bananarang to appear in the Power Wheel when you don't have it unlocked yet
+```

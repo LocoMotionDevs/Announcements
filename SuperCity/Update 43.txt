@@ -1,0 +1,33 @@
+**Super City Update 43**
+**Version 442**
+
+*Changelog*
+```
+- Added a Hero/Villain Turf War
+    - Capture points scattered around the city that Heroes and Villains fight over
+    - Reputation given for certain major tasks
+- Added Titanimal
+    - 6 Varieties of Atlas (Fusions and Common available in Egg Roll starting 12/09/26)
+        - Legendary
+            - Atlas - Monos (Red)
+            - Atlas - Duality (Red/Blue)
+            - Atlas - Inverse (Green)
+        - Rare
+            - Atlas - Trickster (Purple)
+            - Atlas - Harvest (Orange)
+        - Common
+            - Atlas - Primus (Gray)
+- Added Atlas Pack (Available now until 12/09/26)
+    - Legendary
+        - Atlas - Monos
+        - Atlas - Duality
+- Added Skelizzord variants to Egg Roll and Fusion
+- Update one of the Titanimal Billboards
+- Have Asmodeus drop cash on every phase defeated
+- Added analytics for player team, boss defeat, and when cash is earned
+- Fixed Fire Breath performance
+- Replace all Music in the game
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Skelizzord Pack is no longer available for purchase after Shop Reset
+```

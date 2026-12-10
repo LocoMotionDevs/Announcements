@@ -1,0 +1,7 @@
+**Super City Update 34 - Hotfix 1**
+**Version 334**
+
+*Changelog*
+```
+- Fixed a bug that was causing the Just Ice Pack terminal to be unavailable
+```

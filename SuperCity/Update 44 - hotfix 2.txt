@@ -1,0 +1,14 @@
+**Super City Update 44 - Hotfix 2**
+**Version 489**
+
+*Changelog*
+```
+- Fixed a crash some Quest players hit while playing
+- Fixed a bug where Quick Play or joining a lobby by code could put you in more than one lobby at once
+- Fixed a bug where Grizzle only showed its head in Wardrobe bubbles
+- Fixed a bug where landed honey streaks floated above the ground
+- Fixed a bug where burn and freeze effects didn't play properly on enemies
+- Fixed a bug where sounds clicked or cut off when you moved away from them
+- Fixed a bug where the Train's arrival sound kept playing after it stopped
+- Blimps can now be heard from further away
+```

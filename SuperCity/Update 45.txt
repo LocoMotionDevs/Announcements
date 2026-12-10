@@ -1,0 +1,62 @@
+**Super City Update 45**
+**Version 518**
+
+*Changelog*
+```
+- Added Random Events every 5 minutes: $10,000 for completing one, plus a bonus for top players
+    - Rampage, Top Speed, Conquest, Ghost Town, Cash Grab, Boss Rush, Heist Crew, Turf War, Road Rage, Showdown, Globetrotter, Kaiju Carnage, Sky Clear, Star-Studded, Train Attack and Chopper Attack
+- Added Superhero Events
+    - Backdraft, Cold Snap, Ironclad, Miasma, Stormwing, Gale, Undertow, Arcana, Eclipse and Radiant attack the city. Bring one down for $15,000
+    - All-Star Attack: every Superhero at once, for $50,000
+    - Superheroes checklist: 100 Gold each, plus 500 for all 10
+- New Titanimal: Master Mind, with 6 variants total
+- Master Mind Pack, Master Mind Antelope and Master Mind Bird
+- Added Titanimal Eggs
+    - Enemies, Bosses and objects can drop eggs with their Cash
+    - Hatch eggs into Common Titanimals for 1,500 Gold, or sell them for $10,000
+    - The hub's pet trucks now sell 8 different Titanimals on a daily rotation
+- Added the Christmas Event (through December 31), with daily login Gold and rewards Santa Hat, Elf Hat, Snow Owl and Reindeer
+- The City is now twice as big, with 5 Districts, new buildings, cranes and Train Stations
+- Updated Parks and Ocean, with beaches, piers, islands, boats and swimming
+- Parks come alive with visitors, birds, soccer, tennis, baseball, boxing and breakdancing
+- Added Seasons and 15 weathers: it's Winter, with snow building up on the city, plus puddles, dust and frost
+- Added Sky Traffic: Hot Air Balloons, Character Floats and Planes to destroy for Cash
+- Pick up, throw and eat smaller objects
+- New look for every menu, HUD and nametag, plus a new pause menu, player reports and settings
+- Added the Progression Board in the hub, plus Tutorial and Welcome Checklists
+- The game starts in Quick Play
+- Muted players stay muted in every room
+- Fusing Titanimals now asks you to confirm first
+- Boss rewards go to everyone who damaged the Boss
+- The radar reaches the whole city and marks every Boss and Superhero
+- Bosses no longer target dead players
+- Titanimals can't be flung across the city
+- Homing missiles now spread out
+- Daily missions include powers owned through premium packs
+- Failed Egg Rolls are refunded
+- Big piles of Cash are collected at once
+- Voices come from players' heads, at an even volume
+- You can go further out before being reset
+- You now step up over curbs
+- Faster loading and performance improvements
+- Fixed the hub's safe area missing the furthest bases
+- Fixed freezes when breaking lots of props or respawning
+- Fixed jittery enemies, cars, pets and held objects
+- Fixed new players landing in unjoinable lobbies or starting with empty power charges
+- Fixed Titanimals getting unequipped, losing XP, jumping in health on level up, or being lost in failed fusions
+- Fixed premium pack items sometimes showing up late
+- Fixed Daily Missions not refreshing daily
+- Fixed Cash going missing when banking or collecting Boss Cash
+- Fixed turf captures breaking at a distance
+- Fixed buildings ignoring hits or coming back when the host changed
+- Fixed getting launched when grabbing objects or snap turning
+- Fixed beam powers cutting out while flying fast
+- Fixed Nova pushing neutral players
+- Fixed joysticks stopping with your hands on the ground
+- Fixed bugs with Energy Projection, Rockets, Lightning Axe and Taurus's axe
+- Fixed Blast and Laser Eyes ignoring Sound Effects volume
+- Fixed seeing your own mouth, spinning steering wheels and jumping blimp wrecks
+- Fixed hub pod collision and Grizzles sticking out of the locker
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+```

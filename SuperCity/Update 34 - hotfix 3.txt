@@ -1,0 +1,7 @@
+**Super City Update 34 - Hotfix 3**
+**Version 337**
+
+*Changelog*
+```
+- Added the ability to purchase Gold from the Meta Store Listing outside of game
+```

@@ -1,0 +1,28 @@
+**Super City Update 42**
+**Version 428**
+
+*Changelog*
+```
+- Added Halloween Pack (LIMITED TIME ONLY – VARIANTS WILL NOT BE IN EGG ROLL - Available now until 11/11/26)
+    - Legendary
+        - Lizzord – Wizzord (Wizard)
+        - Gigantape – Zombeat (Zombie)
+        - Phantomb – Ragu (Chef)
+- Added Halloween Event for Free Earnable Content (LIMITED TIME ONLY – VARIANTS AND COSMETICS WON’T BE AVAILABLE OUTSIDE THE EVENT)
+    - Lizzord – Wraith – Rare (Red and White)
+    - Hero Body – Spooky Bear
+    - Arms – Skele
+    - Hat – Candy Corn
+    - Gold and Cash rewards (various)
+- Added Mission Types
+    - Kill players
+    - Kill buildings
+    - Kill bosses
+    - Do Heists
+- Added Halloween Decorations around the Hub Platform
+- Added Halloween NPCs roaming the Map
+- Added Power Energy Projection to the Power Shop
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Lumen Troop Pack is no longer available for purchase after Shop Reset
+```

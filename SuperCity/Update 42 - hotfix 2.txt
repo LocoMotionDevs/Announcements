@@ -1,0 +1,12 @@
+**Super City Update 42 - Hotfix 2**
+**Version 436**
+
+*Changelog*
+```
+- Update the Tomahawk error message to be less confusing
+- Fixed a bug where a couple objects would be floating over one Player base
+- Fixed a bug where the Zombeat Titanimal hand would detach
+- Fixed a bug where the Zombeat Titanimal jaw bones weren’t working correctly
+- Fixed a bug where Halloween Titanimals were incorrectly part of the Fusion system
+- Fix several minor bugs that caused error spam
+```

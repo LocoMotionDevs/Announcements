@@ -1,0 +1,59 @@
+**Super City Update 37**
+**Version 384**
+
+*Changelog*
+```
+- Added Titanimals
+    - 8 Varieties of Phantomb
+        - Legendary
+            - Phantomb - Spectre - (blue and magenta)
+            - Phantomb - Vampire (white)
+            - Phantomb - Possessed (light pink)
+        - Rare
+            - Phantomb - Vacant (blue and red)
+            - Phantomb - Infernal (red)
+            - Phantomb - Haunted (gray)
+        - Common
+            - Phantomb - (purple)
+            - Phantomb - Draconic (purple and green)
+    - 2 NEW Varieties of Lizzord
+        - Legendary
+            - Lizzord – Gilded (green and gold)
+        - Rare
+            - Lizzord – Cool (orange)
+    - 1 NEW Variety of Gigantape
+        - Common
+            - Gigantape – Stripe (light brown)
+- Added Phantomb Pack (Available until 9/2/26)
+    - Legendary Phantomb – Possessed (light pink)
+    - Legendary Phantomb – Vampire (white)
+- Added Powers
+    - Hover (Exclusive to Phantomb Titanimal – Any Rarity)
+    - Skull Beam (Exclusive to Phantomb Titanimal – Any Rarity)
+- Rebalance Economy
+    - Daily missions now also give $10k Cash each
+    - Increase Cash drops from Small Objects & Enemies (but not Bosses) based on your Wanted Level
+    - Increase Cash drops from Small Objects & Enemies (but not Bosses) based on the number of Enemy-Team Players in the Lobby
+    - Increase the reward from Heists a bunch
+- Rebalance Boss
+    - Increase Azazel's Health 17500 -> 25000
+- Rebalance Titanimals
+    - General
+        - Increase the Lockout Period 60 seconds -> 90 after a Titanimal is killed
+        - Decrease Health Regen while in Titanimal form
+        - Globally Nerf Titanimal Health & Damage
+            - 0.7x damage
+            - 1.5x damage taken
+            - 0.5x health regen
+    - Lizzord
+        - Decrease Fire Breath damage 40 -> 30
+- Rebalance Projectiles
+    - Increase the Global Projectile Cap 12 -> 15
+- Increased Cash pickup radius for Titanimals
+- Added a new Billboard for Mayhem Dash : Sky City Sanrio Characters
+- (Hopefully) fix a bug with Fire Breath when your Titanimal is very large
+- Fixed a bug where Cash pickups were getting caught on walls
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Gigantape Pack is no longer available for purchase after Shop Reset
+```

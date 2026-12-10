@@ -1,0 +1,12 @@
+**Super City Update 36 - Hotfix 2**
+**Version 368**
+
+*Changelog*
+```
+- Limit the number of Projectiles that can be spawned at once
+- Disable Teleporters when you’re too large to use them
+- Adjusted XP gain rates for Titanimals
+- Fixed a bug with Pause Menu interactions when using Titanimals
+- Fixed a bug with Bananarang hit SFX
+- Fixed a bug that allowed Power Upgrades to affect Titanimals
+```

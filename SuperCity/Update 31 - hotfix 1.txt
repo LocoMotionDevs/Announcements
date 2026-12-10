@@ -1,0 +1,7 @@
+**Super City Update 31 - Hotfix 1**
+**Version 307**
+
+*Changelog*
+```
+- Fixed a bug that was causing Azazel to summon Rocket VFX that wouldn't despawn
+```

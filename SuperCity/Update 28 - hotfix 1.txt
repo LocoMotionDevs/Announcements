@@ -1,0 +1,11 @@
+**Super City Update 28 - Hotfix 1**
+**Version 282**
+
+*Changelog*
+```
+- (Hopefully) Fix a bug causing lag and occasional crashes in large lobbies
+- Fix nametags on giant players being the wrong size
+- Fix boss laser beams damaging you even when they didn't touch you
+- Fix daily missions "Destroy with X power" counting incorrectly
+- Fix hot dog cart/hot dog car not counting for certain daily missions
+```

@@ -1,0 +1,29 @@
+**Super City Update 33**
+**Version 321**
+
+*Changelog*
+```
+- Added Just Ice Pack
+    - Added Supercat
+    - Added Hyperdonk
+- Added Powers
+    - Added Freeze Power (Exclusive to Just Ice Pack until it enters Power Shop 7/8/2026)
+    - Nova moves to Power Shop
+- Added Pets
+    - Herring
+    - Arctic Fox
+    - Tuna
+    - Squirrel
+    - Jerboa
+    - Turtle
+    - Ostrich
+    - Cerberus
+    - Owl
+    - Flamingo
+- Added Car Wheel rotation
+- Improve Building Destruction VFX
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Dark Nova Pack is no longer available for purchase after Shop Reset
+- Continue to fix bugs related to shop resets
+```

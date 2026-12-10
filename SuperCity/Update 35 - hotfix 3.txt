@@ -1,0 +1,12 @@
+**Super City Update 35 - Hotfix 3**
+**Version 350**
+
+*Changelog*
+```
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Disable dynamic resolution to fix flickering
+- Fixed a bug where if you had so many Powers the icons would overlap, they no longer will
+    - Instead, now it will form multiple rings
+- Make the local player base sign yellow
+```

@@ -1,0 +1,8 @@
+**Super City Update 30 - Hotfix 1**
+**Version 301**
+
+*Changelog*
+```
+- Fixed a bug that made the Sword power visible in UI for players accidentally
+- Fixed a bug that caused debug powers to show in missions
+```

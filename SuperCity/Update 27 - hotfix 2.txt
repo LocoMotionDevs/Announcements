@@ -1,0 +1,9 @@
+**Super City Update 27 - Hotfix 2**
+**Version 275**
+
+*Changelog*
+```
+- Reenable diamond and boss spawners
+- Stop buildings with diamond and boss spawners from collapsing
+- Show the city in the main menu
+```

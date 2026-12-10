@@ -1,0 +1,7 @@
+**Super City Update 35 - Hotfix 1**
+**Version 346**
+
+*Changelog*
+```
+- Fixed a bug where Prop Knife could disguise as Heist buildings
+```

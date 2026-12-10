@@ -1,0 +1,25 @@
+**Super City Update 24**
+**Version 248**
+
+*Changelog*
+```
+- Add Indestructible Pack
+- Add Super Fist power
+- Reset the Diamonds location (you can now claim it again)
+- Add subtle player body rotation
+- Update punch impact FX
+- Add Startup Screens
+    - Code of Conduct screen
+    - Analytics Screen
+- Update analytics
+- Fix bug where FX sometimes wouldn't follow projectiles
+- Fix bug where small objects didn't spawn in quickly enough
+- Fix bug where share powers kiosk would disappear
+- Fix bug where FX would play at too far of a distance
+- Add a slider for player voice volume
+- Add a reset countdown to the daily mission UI
+- Concentrate players in a smaller number of rooms
+- Fix a bug with the giant mode + the LIV third person camera
+- Fix a bug where you could swap to invalid powers
+- Fix a bug where the power wheel could glitch after unlocking a new power
+```

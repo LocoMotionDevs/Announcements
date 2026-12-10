@@ -1,0 +1,33 @@
+**Super City Update 34**
+**Version 331**
+
+*Changelog*
+```
+- Added Iron Zeroes Pack
+    - Added Brutal Bovine
+    - Added Necromooncer
+- Added Starter Pack ($4.99 USD), includes the following;
+    - 2000 Gold
+    - Night Raven Skin
+    - Night Raven Mask
+- Added Powers
+    - Added Skeleton Chain Power (Exclusive to Iron Zeroes Pack until it enters Power Shop 7/15/2026)
+    - Super Smash moves to Power Shop
+- Added Pets
+    - Dolphin
+    - Koala
+    - Dog
+    - Deer
+    - Goose
+    - Meerkat
+    - Taipan
+    - Gorilla
+    - Hippo
+    - Adder
+- Added Tomahawk Anti-Cheat
+- Added Upgrade Bundles
+- Improved quality of Preview Videos
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Indestructible 2nd Edition Pack is no longer available for purchase after Shop Reset
+```

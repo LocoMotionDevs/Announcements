@@ -1,0 +1,9 @@
+**Super City Update 36 - Hotfix 3**
+**Version 369**
+
+*Changelog*
+```
+- Fixed an internal error log with Pack Ranger
+- (Try) to fix an error with bullet pooling
+- (Try) to fix an error with Nova despawn
+```

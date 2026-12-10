@@ -1,0 +1,43 @@
+**Super City Update 30**
+**Version 298**
+
+*Changelog*
+```
+- Added Wonder Web Pack
+    - Added Wonder Web
+    - Added Black Wonder Web
+- Added Powers
+    - Added Web Shot Power (Exclusive to Wonder Web Pack until it enters Power Shop 6/17/2026)
+    - Grapple Cape moves to Power Shop
+- Added Pets
+    - Baboon
+    - Golden Eagle
+    - Gazelle
+    - Giraffe
+    - Leviathan
+    - Chimp
+    - Cobra
+    - Badger
+    - Piranha
+    - Whale
+- Reset City Map Layout
+- Reset Diamond Location (claim it again!)
+- Added hints on how to switch Powers
+- Giant Power is now disabled when you are inside Shops to prevent accidental purchases
+- Added Dynamic Voice Chat Player Volume
+- Improved or Added various Sound Effects
+    - Boss intro sounds
+    - Space Ship hover sounds
+    - Boss death
+    - Boss Shield broken
+    - Police car siren
+    - Laser bullet shoot
+    - Laser bullet hit
+    - Laser bullet whizz
+    - Giant Missile launch
+    - Giant Missile thrust
+- Added Boss summoned message
+- Fixed a bug where Boss defeated message was not appearing
+- Fixed a bug where Missile exhaust SFX was not working
+- Defender Pack is no longer available for purchase after Shop Reset
+```
