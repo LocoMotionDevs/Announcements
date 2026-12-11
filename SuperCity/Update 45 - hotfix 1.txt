@@ -1,0 +1,23 @@
+**Super City Update 45 - Hotfix 1**
+**Version 523**
+
+*Changelog*
+```
+- Added Patch Notes to the pause menu, so you can read every update in game
+- Uses much less memory on Quest, for fewer crashes
+- Fixed rare crashes when smashing or picking up moving boats, cars and other objects
+- Fixed some voices playing far too loud and ignoring the voice volume slider
+- Fixed a freeze between the loading screen and the menu
+- Fixed the Try Your Luck machine locking you out after a failed roll
+- Only one Boss can be summoned at a time, and you're only charged once it's accepted
+- Fixed Bosses going invincible or teleporting when a player joins mid-fight
+- Fixed getting flung into space by grabbing fast Bosses or vehicles
+- Fixed webs attaching to held objects, boulders and Novas
+- Master Mind: every attack has a cooldown, and the shield has to charge before it fires
+- Snow now covers cranes, containers, the bank, shop trucks and stunt planes, and no longer shows a repeating pattern
+- Planes leave low-poly contrails
+- The Progression Board and Missions panel are now solid
+- Smoother breakdance music, and the capture point countdown ticks every second
+- Shop reset timer shows hours and minutes
+- Performance improvements and bug fixes
+```
