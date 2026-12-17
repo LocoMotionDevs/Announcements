@@ -1,0 +1,31 @@
+**Super City Update 46**
+**Version 535**
+
+*Changelog*
+```
+- Added Pet Perks: every pet now has one of 10 perks
+    - Cash Magnet, Pet Insurance, Healer, Laser, Fireball, Shotgun, Shield, Decoy, Cash Booster and XP Booster
+    - Upgrade a pet with Gold: 1,000 for Tier 2 and 2,000 for Tier 3
+    - Upgraded pets grow up to twice their size, and Tier 3 pets glow
+    - Pets only attack with the Laser, Fireball or Shotgun perk
+- Added a second Pet Slot for 2,500 Gold: bring two different pets, and their perks stack
+- Added Double XP on the Progression Board: 200 Gold for 24 hours, and buying again adds time, up to 3 days
+- Titanimal Eggs can now drop as Rare (10%) or Legendary (1%)
+    - Rare: 3,500 Gold to hatch, or sell for $30,000
+    - Legendary: 10,000 Gold to hatch, or sell for $100,000
+- Christmas comes to the hub: a tree, decorations, a gingerbread man delivering presents, and Santa flying his snowmobile
+- Throwback packs return for a week each, starting Dec 23, Dec 30, Jan 6 and Jan 13
+- Boss and Train events now mark their target as they start
+- Joining during an event shows how long it has left
+- Quick Play avoids lobbies you just left
+- Gigantape's bananas hit harder, but swinging and throwing share one hit cooldown
+- Titanimals past level 100 gain stats more slowly
+- Buildings destroyed together now fall one after another, to cut lag
+- When lots of Cash is on the ground, new drops join nearby pickups
+- Big shots no longer hit the surface they launch from
+- The Chibi Chopper keeps its distance and no longer fires point-blank
+- Performance improvements
+- Fixed losing Cash when a Boss summon fails
+- Fixed headset volume buttons not working and sound getting loud with Voice Chat on
+- Fixed the event box cutting off text
+```
