@@ -1,0 +1,155 @@
+**Elements Divided Update 46**
+**Version 867**
+
+*Changelog*
+```
+- Winter is back in the Hub World
+	- Snow, a winter sky and Christmas decorations
+	- The Old Master and two gnomes are out celebrating
+- Added Simplified Chinese
+- Added Tournament Animal
+	- Pink Big Wolf (Cornosgg)
+- Added Jimpie Shaders
+	- EG Jimpie
+	- Halo Jimpie
+- Added the Kitsune Mask
+	- Unlocked by beating The Old Master Campaign on Normal or harder
+- Added Settings
+	- Comfort Vignette: darkens the edges of your view at high speed
+	- Block by holding B/Y
+	- Keep Hub World music playing during combat
+	- Show Kill Feed
+- Added an Overtime Zone roof
+	- Lowers from 60m to 10m above the zone; players above it take zone damage
+- Added an Inactivity warning 10 seconds before you're returned to the Main Menu
+- Added messages explaining why you were returned to the Main Menu
+	- Kicked by the Host, inactive, or lost connection
+- Added a message when you join a match in progress as a Spectator
+- Menu Changes
+	- Kick, Block, Remove Friend and Transfer Host ask you to tap again to confirm
+	- The Ready UI shows why the countdown hasn't started
+	- Element, Technique and Ultimate menus tell you when your loadout can only be changed in the Hub
+	- Clearer messages for invalid lobby codes, sign-in failures, connection failures and missing lobbies
+	- Campaigns are listed in order, with Boss Rush and The Old Master last
+	- Campaign Briefings show enemy names properly
+	- Usernames are limited to 20 characters
+- Friends Panel Changes
+	- Shows a loading message, and a message when you have no friends yet
+	- Shows if friends are in the Hub or in a Match
+- Social Panel Changes
+	- The Block button is available even if the player has voice chat off
+	- The Kick button shows as "Private Lobbies Only" in public lobbies instead of being hidden
+	- Ultimate names match the Ultimate's glow color
+- Language Changes
+	- Translated much more of the game into French, German, Spanish, Japanese and Korean
+	- Text without a translation shows in English instead of an error
+	- Dates and times use your language's format
+	- The default language follows your headset's language
+- Hub Changes
+	- The Hub spawn platform and menu zones are protected from knockback, Vacuums, grabs, Blood Control and Plant Turrets
+	- The Hub Chicken Boss despawns after 5 minutes
+	- The Chicken Boss wears its Santa hat from December 1st to January 7th
+- Quest 2 players can select the LIV Camera (disables Space Warp)
+- Spirit Form players can see Ghosts
+- Old Master voice lines are louder
+- Improved performance, especially in big Co-Op fights on Quest
+	- Enemy particle effects now pass through floors and walls
+	- Achievement progress on Quest is saved every 10 seconds, so unlocks can show up to 10 seconds late
+- Speed and Damage Powerup vignettes fade out over their last 3 seconds
+- Everyone's Stamina refills when the Tutorial is complete
+```
+
+```
+- Balance Changes
+	- General
+		- Elemental movement is 50% faster (gliding, blasts, jetpacks, dashes and grapples)
+		- Speed boosts and slows now affect elemental movement
+		- Speed Powerup x2 -> x1.75
+		- Throws cost 0.75 Stamina (was 1) and no longer add your body's speed
+		- Dashes recharge at full speed within 10m of a surface or in an enemy's Air Vacuum, half speed higher up
+		- Held moves that can't be destroyed now destroy attacks that hit them
+		- Grabbing an enemy's Wall, Earth Ball or Boulder while they hold it gives you 50% control
+	- Air
+		- Air Stream Might 2 -> 3
+		- Air Sword cooldown 1.5s -> 1.2s
+		- Air Vacuum range 2m -> 2.5m
+		- Air Blast redirects your speed in the blast direction (+3 m/s, at least 15 m/s)
+		- Air Stepping: dash recharge +25% -> +50%, dash duration -50% -> -33%, no longer reduces damage
+		- Spirit Orb explosion 2m -> 2.5m
+		- Storm Blast and Storm Tornado Might 2 -> 3; Storm Tornado always homes
+		- Storm Bomb explosion 2m -> 3m
+		- Storm Prison 7m -> 8.5m, now pulls targets down
+	- Earth
+		- Earth Wall base Might 1 -> 0
+		- One-handed Earth Ball acceleration 8 -> 6.4
+		- Ground Slam on top of an enemy hits mid-air with +1 Might and bounces you up
+		- Lava Wave Might 6 -> 5
+		- Lava Stream freezes into a Boulder instead of a Spear
+	- Fire
+		- Fire Dagger Might 2 -> 3
+		- Flamethrower Might 0.5 -> 1, flight +80%
+		- Fire Blast self-knockback -10%
+		- Fire Jetpack on the ground only pushes forward and stays grounded
+		- Fire Orb no longer detonates Bow Arrows
+		- Lightning Might: Spear 3 -> 4, Power 4 -> 5, Bolt 10 -> 12, Bolt Impact 3 -> 4, Sword 3 -> 4
+		- Lightning Spear throws 50% faster
+		- Lightning Swords can be drawn during the charge-up
+		- Lightning Dash no longer deals damage or counts as a Dash
+	- Water
+		- Water Stream durability +1
+		- Polar Style cost 2 -> 4
+		- Icicle Might 3 -> 2, Ice Snake Might 4 -> 3
+		- Snowstorms are blocked by Earth and Ice Walls
+		- Blood Rend Might 10 -> 8
+		- Blood Control can no longer fling players across the map
+		- Plant Turrets have 50 Health and Co-Op enemies now attack them
+- Co-Op Changes
+	- Enemies spawn on the ground and never right next to a player
+	- Boss kills now count in Co-Op
+	- Walking enemies climb stairs and no longer stutter
+	- Fixed Bosses getting stuck in the air during jump and fly slams
+	- Fixed Mech Boss missiles chasing dead players
+	- Fixed the Old Master's ground Ultimates spawning in the sky
+	- Fixed the Assault Walker hopping high and floating upward
+	- Fixed the Ice Golem's snow carrying into the Hub
+```
+
+```
+- Voice Chat Changes
+	- Deafen and Voice Volume 0 fully silence voice chat
+	- Muting a player now lasts until you close the game
+	- Voice chat outages no longer stop the game from starting
+- Fixed "Failed to get user proof" errors on startup
+- Fixed the first game start freezing
+- Fixed a desync when joining a match with Walls out
+- Fixed being knocked through Death Zones at high speed
+- Fixed dying in a Death Zone as the match ends leaving you stuck under the Hub
+- Fixed falling through the Hub when loading into Ranked
+- Fixed players escaping the Campaign War Room
+- Fixed Capture the Flag declaring the wrong winner when only one team was left
+- Fixed Flag captures only counting the moment you entered the capture point
+- Fixed Spectators being shown Victory or Defeat and highlighted as winners
+- Fixed the post-match scoreboard highlighting the wrong winners
+- Fixed the Spectators panel covering the Teams list in the Ready UI
+- Fixed the Tutorial not counting both targets being destroyed
+- Fixed the "Player joined" notification repeating
+- Fixed the match countdown sound playing several times a second
+- Fixed equipping an Ultimate sometimes failing ("Invalid Ultimate Choice")
+- Fixed a failed Friends update showing an error message
+- Fixed unblocking an already unblocked player failing
+- Fixed the United Pack not showing as owned when you own all four Element Packs
+- Fixed bHaptics head shot feedback not triggering for your projectiles
+- Fixed Water and Lava Streams vanishing at walls
+- Fixed Water and Vine Tentacles freezing
+- Fixed Boulders, Spears and Icicles switching models
+- Fixed Storm Bomb throwing twice when releasing one hand and then the other
+- Fixed standing on Ice Trails, Ice Snakes or held Walls refilling flight
+- Fixed Tremorsense showing players and enemies facing the wrong way
+- Fixed emissive colors not glowing in Character Customization
+- Fixed the Meta button recenter moving you through walls
+- Fixed Snowstorms lowering performance on Quest
+- Fixed flickering surfaces and walkway gaps on Pharaoh's Fortress
+- Fixed being able to get under the Tori Shrine
+- Fixed the Sci-Fi Colony warp gate not always pushing players out of the arena
+- Fixed some errors with two-handed abilities, loadouts, the Social Panel, Capture the Flag, Mech Boss and achievements
+```
