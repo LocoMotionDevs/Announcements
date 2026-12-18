@@ -149,7 +149,7 @@
 - Fixed the Meta button recenter moving you through walls
 - Fixed Snowstorms lowering performance on Quest
 - Fixed flickering surfaces and walkway gaps on Pharaoh's Fortress
-- Fixed being able to get under the Tori Shrine
+- Fixed being able to get under the Tori Shrine map
 - Fixed the Sci-Fi Colony warp gate not always pushing players out of the arena
 - Fixed some errors with two-handed abilities, loadouts, the Social Panel, Capture the Flag, Mech Boss and achievements
 ```
