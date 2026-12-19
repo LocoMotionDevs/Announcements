@@ -154,4 +154,5 @@
 - Fixed some errors with two-handed abilities, loadouts, the Social Panel, Capture the Flag, Mech Boss and achievements
 - Known Issues
 	- The menu cursor can smear. To work around it, turn off Application Space Warp or turn on the LIV Camera (both lower performance)
+	- Menus can be jittery
 ```
